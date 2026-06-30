@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template.startup
+package com.github.gmatheus66.octokit.startup
 
 import com.intellij.openapi.diagnostic.thisLogger
 import com.intellij.openapi.project.Project
